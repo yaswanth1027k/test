@@ -5,7 +5,7 @@ A warehouse planning assistant can pick the dock that looks closest and still di
 
 **Start the demo.** Open `Demo.html` in a browser. Choose a plan, enter your answer, and switch between Original, Route change and Control edit. The orange outline locates the edited square. After scoring, choose a dock to trace its shortest route. **Generate a new plan** constructs a fresh cart-reachability triplet in the browser and verifies it from its rendered pixels. The CLI generates reproducible releases in all four question families.
 
-**Read the findings.** `Technical_Brief.pdf` illustrates one actual intervention. `evidence/` contains the complete control predictions, raw visual-pilot responses, answer keys, scores, a replay check and test output. `Walkthrough.mp4` gives a captioned demonstration.
+**Read the findings.** `Technical_Brief.pdf` illustrates one actual intervention. `evidence/` contains the complete control predictions, raw visual-pilot responses, answer keys, scores, a replay check and test output. [Watch the 56-second narrated walkthrough on YouTube](https://www.youtube.com/watch?v=qrx1nBAdIEA).
 
 ## Reproduce the release
 
