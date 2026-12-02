@@ -1,0 +1,278 @@
+[
+  {
+    "answer": "NO",
+    "distances": {
+      "A": null,
+      "B": 2
+    },
+    "edit": null,
+    "family": "reachability",
+    "grid": 7,
+    "group": 0,
+    "id": "f82b95173799960e",
+    "mode": "foot",
+    "role": "base",
+    "sha256": "c077881d0449987b3aa8fbb51472669f5a7b5d68b0bf66270004f8ed95a583b5"
+  },
+  {
+    "answer": "4",
+    "distances": {
+      "A": 4,
+      "B": null
+    },
+    "edit": [
+      6,
+      3
+    ],
+    "family": "distance",
+    "grid": 9,
+    "group": 1,
+    "id": "aecaf104425fc670",
+    "mode": "cart",
+    "role": "changed",
+    "sha256": "06f8301807cd33eefd67768d34d633e4eb102b2bcedfbdd9bc1a1d9b65987893"
+  },
+  {
+    "answer": "B",
+    "distances": {
+      "A": 5,
+      "B": 2
+    },
+    "edit": null,
+    "family": "nearest",
+    "grid": 7,
+    "group": 2,
+    "id": "b7d712b53357f62d",
+    "mode": "foot",
+    "role": "base",
+    "sha256": "9cb6ed41a8dcde35ee582b4ab9e7d1b37817d2eb2c16427c13336d1957bfb9bc"
+  },
+  {
+    "answer": "1",
+    "distances": {
+      "A": null,
+      "B": 2
+    },
+    "edit": [
+      1,
+      5
+    ],
+    "family": "coverage",
+    "grid": 9,
+    "group": 3,
+    "id": "a5b9f0873022cf68",
+    "mode": "cart",
+    "role": "control",
+    "sha256": "c414f3235a6d38bb51734f01b875c02706a330bf68aa1ec5ad42828f9ddfbed7"
+  },
+  {
+    "answer": "NO",
+    "distances": {
+      "A": null,
+      "B": null
+    },
+    "edit": null,
+    "family": "reachability",
+    "grid": 7,
+    "group": 4,
+    "id": "7960f8f1285bdecc",
+    "mode": "cart",
+    "role": "base",
+    "sha256": "fe4785bde56afa3d5f1806f3a6b14734dbc28550df4d19c6314619895ad6ff88"
+  },
+  {
+    "answer": "13",
+    "distances": {
+      "A": 13,
+      "B": 19
+    },
+    "edit": [
+      6,
+      0
+    ],
+    "family": "distance",
+    "grid": 9,
+    "group": 5,
+    "id": "0abf8da6b7bacadd",
+    "mode": "foot",
+    "role": "control",
+    "sha256": "a95f6e6d463d9b0f6bb5a4effd2480ea8b833ca687edef859caa9e0f0573a25d"
+  },
+  {
+    "answer": "B",
+    "distances": {
+      "A": 6,
+      "B": 3
+    },
+    "edit": [
+      2,
+      1
+    ],
+    "family": "nearest",
+    "grid": 7,
+    "group": 6,
+    "id": "0b12dfa785b9a9c8",
+    "mode": "cart",
+    "role": "changed",
+    "sha256": "0bdd8757393c164e936699ef53a19c467169ed03250398a9b0ca6a2b6d3062a1"
+  },
+  {
+    "answer": "0",
+    "distances": {
+      "A": null,
+      "B": null
+    },
+    "edit": [
+      8,
+      4
+    ],
+    "family": "coverage",
+    "grid": 9,
+    "group": 7,
+    "id": "cbd3007961a4f602",
+    "mode": "foot",
+    "role": "changed",
+    "sha256": "366e2004a8fc2a17b74526215f1dd83ac5173078c43333ba42fa0354af8507e1"
+  },
+  {
+    "answer": "NO",
+    "distances": {
+      "A": null,
+      "B": null
+    },
+    "edit": [
+      8,
+      4
+    ],
+    "family": "reachability",
+    "grid": 9,
+    "group": 8,
+    "id": "2115425a0647abaa",
+    "mode": "foot",
+    "role": "changed",
+    "sha256": "f03eaa9811386a100532d454a07b957d238098fa1794cbb2570c70870c07c388"
+  },
+  {
+    "answer": "4",
+    "distances": {
+      "A": 8,
+      "B": 4
+    },
+    "edit": [
+      2,
+      4
+    ],
+    "family": "distance",
+    "grid": 7,
+    "group": 9,
+    "id": "e74d4032665e3a1c",
+    "mode": "cart",
+    "role": "changed",
+    "sha256": "4ff75280ee037f1e1d4e4dfa6943d09ecfe194cf8767cd5d8495e38d1d1c810e"
+  },
+  {
+    "answer": "B",
+    "distances": {
+      "A": 16,
+      "B": 13
+    },
+    "edit": null,
+    "family": "nearest",
+    "grid": 9,
+    "group": 10,
+    "id": "1fe928ffd0984838",
+    "mode": "foot",
+    "role": "base",
+    "sha256": "c486081383e5a3aa974be5356926536c93ddd2f45bf9e21d632d13cbc7ba7ddf"
+  },
+  {
+    "answer": "2",
+    "distances": {
+      "A": 17,
+      "B": 12
+    },
+    "edit": [
+      6,
+      2
+    ],
+    "family": "coverage",
+    "grid": 7,
+    "group": 11,
+    "id": "1a43e1f45a68155f",
+    "mode": "cart",
+    "role": "control",
+    "sha256": "e07aab854199b7634abebfeac2f44cd46f82d394e000dfc92a15b0e6a7ae6eba"
+  },
+  {
+    "answer": "YES",
+    "distances": {
+      "A": null,
+      "B": 5
+    },
+    "edit": [
+      0,
+      5
+    ],
+    "family": "reachability",
+    "grid": 9,
+    "group": 12,
+    "id": "d560f0c35a896b0b",
+    "mode": "cart",
+    "role": "changed",
+    "sha256": "a0dba033b6dc6b30f069685bab6ba42edbcff2e614bf12912c694476530fe31c"
+  },
+  {
+    "answer": "X",
+    "distances": {
+      "A": null,
+      "B": 6
+    },
+    "edit": [
+      2,
+      0
+    ],
+    "family": "distance",
+    "grid": 7,
+    "group": 13,
+    "id": "3aa3284820d91beb",
+    "mode": "foot",
+    "role": "changed",
+    "sha256": "96c98c950203c6bebe0966b1a7a67ff4c8b9e44387a59f15b2468c80eba130c8"
+  },
+  {
+    "answer": "NONE",
+    "distances": {
+      "A": null,
+      "B": null
+    },
+    "edit": [
+      0,
+      7
+    ],
+    "family": "nearest",
+    "grid": 9,
+    "group": 14,
+    "id": "2fd65458fa24acc0",
+    "mode": "cart",
+    "role": "control",
+    "sha256": "25109af89edad3f77c225a70ea6412bd294918a7197d003bcdea43cbcdb731b6"
+  },
+  {
+    "answer": "2",
+    "distances": {
+      "A": 2,
+      "B": 13
+    },
+    "edit": [
+      3,
+      2
+    ],
+    "family": "coverage",
+    "grid": 7,
+    "group": 15,
+    "id": "181e80c0518f48c8",
+    "mode": "foot",
+    "role": "changed",
+    "sha256": "7967afca84f6a3b4ff8550f801d076acc402e2930215df4adb22a0a6e2f56acc"
+  }
+]

@@ -1,0 +1,98 @@
+{
+  "fixed_text": {
+    "all_three_correct": {
+      "correct": 0,
+      "total": 48
+    },
+    "answered": 144,
+    "base_and_changed_correct": {
+      "correct": 0,
+      "total": 48
+    },
+    "base_and_control_correct": {
+      "correct": 17,
+      "total": 48
+    },
+    "by_family": {
+      "coverage": {
+        "correct": 18,
+        "total": 36
+      },
+      "distance": {
+        "correct": 0,
+        "total": 36
+      },
+      "nearest": {
+        "correct": 11,
+        "total": 36
+      },
+      "reachability": {
+        "correct": 18,
+        "total": 36
+      }
+    },
+    "by_mode": {
+      "cart": {
+        "correct": 18,
+        "total": 72
+      },
+      "foot": {
+        "correct": 29,
+        "total": 72
+      }
+    },
+    "missing_or_empty": 0,
+    "overall": {
+      "correct": 47,
+      "total": 144
+    }
+  },
+  "manhattan": {
+    "all_three_correct": {
+      "correct": 0,
+      "total": 48
+    },
+    "answered": 144,
+    "base_and_changed_correct": {
+      "correct": 0,
+      "total": 48
+    },
+    "base_and_control_correct": {
+      "correct": 20,
+      "total": 48
+    },
+    "by_family": {
+      "coverage": {
+        "correct": 18,
+        "total": 36
+      },
+      "distance": {
+        "correct": 5,
+        "total": 36
+      },
+      "nearest": {
+        "correct": 15,
+        "total": 36
+      },
+      "reachability": {
+        "correct": 18,
+        "total": 36
+      }
+    },
+    "by_mode": {
+      "cart": {
+        "correct": 25,
+        "total": 72
+      },
+      "foot": {
+        "correct": 31,
+        "total": 72
+      }
+    },
+    "missing_or_empty": 0,
+    "overall": {
+      "correct": 56,
+      "total": 144
+    }
+  }
+}

@@ -1,0 +1,866 @@
+[
+  {
+    "id": "8c0de5bd1e32a58c",
+    "image": "images/8c0de5bd1e32a58c.png",
+    "question": "Which dock is closest to S for a loaded cart? Answer A, B, TIE, or NONE if neither is reachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "9496a0e0a9267c83",
+    "image": "images/9496a0e0a9267c83.png",
+    "question": "What is the fewest steps for a person on foot from S to dock A? Answer with an integer, or X if unreachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "a81eab036a188251",
+    "image": "images/a81eab036a188251.png",
+    "question": "What is the fewest steps for a loaded cart from S to dock A? Answer with an integer, or X if unreachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "43e8479fbb7006d0",
+    "image": "images/43e8479fbb7006d0.png",
+    "question": "What is the fewest steps for a loaded cart from S to dock B? Answer with an integer, or X if unreachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "6eba3ba1db8bdd9e",
+    "image": "images/6eba3ba1db8bdd9e.png",
+    "question": "Which dock is closest to S for a loaded cart? Answer A, B, TIE, or NONE if neither is reachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "e3549a13f4403344",
+    "image": "images/e3549a13f4403344.png",
+    "question": "How many of the two docks can a person on foot reach from S? Answer 0, 1, or 2.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "797a80391a1c26cc",
+    "image": "images/797a80391a1c26cc.png",
+    "question": "Which dock is closest to S for a person on foot? Answer A, B, TIE, or NONE if neither is reachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "5adf25e8fa9bd92e",
+    "image": "images/5adf25e8fa9bd92e.png",
+    "question": "How many of the two docks can a loaded cart reach from S? Answer 0, 1, or 2.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "cc8fb65b0a05526a",
+    "image": "images/cc8fb65b0a05526a.png",
+    "question": "Can a loaded cart reach dock A from S? Answer YES or NO.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "f1f6097e5f9442d4",
+    "image": "images/f1f6097e5f9442d4.png",
+    "question": "Which dock is closest to S for a person on foot? Answer A, B, TIE, or NONE if neither is reachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "9808ce73ee3f42e8",
+    "image": "images/9808ce73ee3f42e8.png",
+    "question": "Can a person on foot reach dock B from S? Answer YES or NO.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "0481069b870bf180",
+    "image": "images/0481069b870bf180.png",
+    "question": "Can a person on foot reach dock A from S? Answer YES or NO.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "614d338ca57a7985",
+    "image": "images/614d338ca57a7985.png",
+    "question": "What is the fewest steps for a loaded cart from S to dock B? Answer with an integer, or X if unreachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "f238ab7973e93d8f",
+    "image": "images/f238ab7973e93d8f.png",
+    "question": "How many of the two docks can a person on foot reach from S? Answer 0, 1, or 2.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "c0e29d57ad1e33c0",
+    "image": "images/c0e29d57ad1e33c0.png",
+    "question": "Which dock is closest to S for a person on foot? Answer A, B, TIE, or NONE if neither is reachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "aebed85067a5daaf",
+    "image": "images/aebed85067a5daaf.png",
+    "question": "Which dock is closest to S for a loaded cart? Answer A, B, TIE, or NONE if neither is reachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "bf1a1dc6cf8f01fb",
+    "image": "images/bf1a1dc6cf8f01fb.png",
+    "question": "Which dock is closest to S for a loaded cart? Answer A, B, TIE, or NONE if neither is reachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "e398a3d958367c98",
+    "image": "images/e398a3d958367c98.png",
+    "question": "Can a loaded cart reach dock A from S? Answer YES or NO.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "3b1bd5b8c4872950",
+    "image": "images/3b1bd5b8c4872950.png",
+    "question": "Can a person on foot reach dock A from S? Answer YES or NO.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "04b984e83dfe3fe8",
+    "image": "images/04b984e83dfe3fe8.png",
+    "question": "Can a loaded cart reach dock A from S? Answer YES or NO.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "82eba7b741ee4ca8",
+    "image": "images/82eba7b741ee4ca8.png",
+    "question": "Can a loaded cart reach dock B from S? Answer YES or NO.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "cc06f3e9db7968da",
+    "image": "images/cc06f3e9db7968da.png",
+    "question": "Can a loaded cart reach dock B from S? Answer YES or NO.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "577e49c98959ab18",
+    "image": "images/577e49c98959ab18.png",
+    "question": "What is the fewest steps for a loaded cart from S to dock B? Answer with an integer, or X if unreachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "d96f1d1be106c495",
+    "image": "images/d96f1d1be106c495.png",
+    "question": "Can a loaded cart reach dock A from S? Answer YES or NO.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "f5c6c853dfbc47bf",
+    "image": "images/f5c6c853dfbc47bf.png",
+    "question": "What is the fewest steps for a person on foot from S to dock A? Answer with an integer, or X if unreachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "a020d8e90d5fb9ec",
+    "image": "images/a020d8e90d5fb9ec.png",
+    "question": "Can a loaded cart reach dock A from S? Answer YES or NO.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "6083a1ddc0974c1f",
+    "image": "images/6083a1ddc0974c1f.png",
+    "question": "Which dock is closest to S for a loaded cart? Answer A, B, TIE, or NONE if neither is reachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "efd6327bdf8afcb0",
+    "image": "images/efd6327bdf8afcb0.png",
+    "question": "How many of the two docks can a person on foot reach from S? Answer 0, 1, or 2.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "43abbf1f44f075fa",
+    "image": "images/43abbf1f44f075fa.png",
+    "question": "Can a person on foot reach dock B from S? Answer YES or NO.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "28a8aa3e140e6984",
+    "image": "images/28a8aa3e140e6984.png",
+    "question": "Which dock is closest to S for a loaded cart? Answer A, B, TIE, or NONE if neither is reachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "3c4d2c9c23e30b32",
+    "image": "images/3c4d2c9c23e30b32.png",
+    "question": "Which dock is closest to S for a loaded cart? Answer A, B, TIE, or NONE if neither is reachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "5a9b04f5425da9ca",
+    "image": "images/5a9b04f5425da9ca.png",
+    "question": "How many of the two docks can a person on foot reach from S? Answer 0, 1, or 2.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "cc4af889fd95bc56",
+    "image": "images/cc4af889fd95bc56.png",
+    "question": "Which dock is closest to S for a person on foot? Answer A, B, TIE, or NONE if neither is reachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "aedc2445cbb5aa1f",
+    "image": "images/aedc2445cbb5aa1f.png",
+    "question": "How many of the two docks can a person on foot reach from S? Answer 0, 1, or 2.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "f989c41715b2392f",
+    "image": "images/f989c41715b2392f.png",
+    "question": "Can a loaded cart reach dock B from S? Answer YES or NO.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "254f46ee4b4c8de5",
+    "image": "images/254f46ee4b4c8de5.png",
+    "question": "What is the fewest steps for a person on foot from S to dock A? Answer with an integer, or X if unreachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "81536e5168114e0d",
+    "image": "images/81536e5168114e0d.png",
+    "question": "What is the fewest steps for a person on foot from S to dock B? Answer with an integer, or X if unreachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "6b0985868704fb15",
+    "image": "images/6b0985868704fb15.png",
+    "question": "What is the fewest steps for a person on foot from S to dock B? Answer with an integer, or X if unreachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "922a25e5cd19473e",
+    "image": "images/922a25e5cd19473e.png",
+    "question": "Which dock is closest to S for a loaded cart? Answer A, B, TIE, or NONE if neither is reachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "7d60bdc56dc6c103",
+    "image": "images/7d60bdc56dc6c103.png",
+    "question": "How many of the two docks can a person on foot reach from S? Answer 0, 1, or 2.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "c627553fa1acc3bf",
+    "image": "images/c627553fa1acc3bf.png",
+    "question": "What is the fewest steps for a loaded cart from S to dock A? Answer with an integer, or X if unreachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "32f8854824061924",
+    "image": "images/32f8854824061924.png",
+    "question": "Can a loaded cart reach dock A from S? Answer YES or NO.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "37988711783b3555",
+    "image": "images/37988711783b3555.png",
+    "question": "Which dock is closest to S for a person on foot? Answer A, B, TIE, or NONE if neither is reachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "3ce67b1de65127c6",
+    "image": "images/3ce67b1de65127c6.png",
+    "question": "Which dock is closest to S for a loaded cart? Answer A, B, TIE, or NONE if neither is reachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "dd5e047bea07edef",
+    "image": "images/dd5e047bea07edef.png",
+    "question": "Which dock is closest to S for a person on foot? Answer A, B, TIE, or NONE if neither is reachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "fea2442afc60f7e7",
+    "image": "images/fea2442afc60f7e7.png",
+    "question": "Which dock is closest to S for a loaded cart? Answer A, B, TIE, or NONE if neither is reachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "de63ed41ac317a90",
+    "image": "images/de63ed41ac317a90.png",
+    "question": "Which dock is closest to S for a person on foot? Answer A, B, TIE, or NONE if neither is reachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "d49c57f08cdb43be",
+    "image": "images/d49c57f08cdb43be.png",
+    "question": "How many of the two docks can a person on foot reach from S? Answer 0, 1, or 2.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "cd57f296fc659fb3",
+    "image": "images/cd57f296fc659fb3.png",
+    "question": "What is the fewest steps for a loaded cart from S to dock A? Answer with an integer, or X if unreachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "87dfa9a95e810319",
+    "image": "images/87dfa9a95e810319.png",
+    "question": "Can a loaded cart reach dock A from S? Answer YES or NO.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "ed9c2eb7f1a5fb88",
+    "image": "images/ed9c2eb7f1a5fb88.png",
+    "question": "How many of the two docks can a loaded cart reach from S? Answer 0, 1, or 2.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "c321983f3b6e3df2",
+    "image": "images/c321983f3b6e3df2.png",
+    "question": "How many of the two docks can a loaded cart reach from S? Answer 0, 1, or 2.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "e3a9753a39e574a7",
+    "image": "images/e3a9753a39e574a7.png",
+    "question": "Can a loaded cart reach dock A from S? Answer YES or NO.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "f37628e8b9ad59bc",
+    "image": "images/f37628e8b9ad59bc.png",
+    "question": "What is the fewest steps for a person on foot from S to dock A? Answer with an integer, or X if unreachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "8458287b4682d800",
+    "image": "images/8458287b4682d800.png",
+    "question": "How many of the two docks can a person on foot reach from S? Answer 0, 1, or 2.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "5f1cd6133844633c",
+    "image": "images/5f1cd6133844633c.png",
+    "question": "What is the fewest steps for a person on foot from S to dock A? Answer with an integer, or X if unreachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "e4dd2e3a941187a3",
+    "image": "images/e4dd2e3a941187a3.png",
+    "question": "What is the fewest steps for a person on foot from S to dock A? Answer with an integer, or X if unreachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "360ccf17165620e6",
+    "image": "images/360ccf17165620e6.png",
+    "question": "What is the fewest steps for a person on foot from S to dock B? Answer with an integer, or X if unreachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "1916e9583a881605",
+    "image": "images/1916e9583a881605.png",
+    "question": "What is the fewest steps for a loaded cart from S to dock A? Answer with an integer, or X if unreachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "6391f41a4c91eb20",
+    "image": "images/6391f41a4c91eb20.png",
+    "question": "How many of the two docks can a person on foot reach from S? Answer 0, 1, or 2.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "bdb1e62af35b872b",
+    "image": "images/bdb1e62af35b872b.png",
+    "question": "Can a loaded cart reach dock B from S? Answer YES or NO.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "e0c5843825edfb3b",
+    "image": "images/e0c5843825edfb3b.png",
+    "question": "What is the fewest steps for a loaded cart from S to dock B? Answer with an integer, or X if unreachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "d3ec5f543659380d",
+    "image": "images/d3ec5f543659380d.png",
+    "question": "How many of the two docks can a loaded cart reach from S? Answer 0, 1, or 2.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "5e2aea3de796955d",
+    "image": "images/5e2aea3de796955d.png",
+    "question": "What is the fewest steps for a loaded cart from S to dock A? Answer with an integer, or X if unreachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "2a6bd10e3dd0e87b",
+    "image": "images/2a6bd10e3dd0e87b.png",
+    "question": "What is the fewest steps for a loaded cart from S to dock B? Answer with an integer, or X if unreachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "0d8a8ea311cdfaee",
+    "image": "images/0d8a8ea311cdfaee.png",
+    "question": "How many of the two docks can a person on foot reach from S? Answer 0, 1, or 2.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "37845e73313efe79",
+    "image": "images/37845e73313efe79.png",
+    "question": "What is the fewest steps for a person on foot from S to dock A? Answer with an integer, or X if unreachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "f57c29e8a4cda8b9",
+    "image": "images/f57c29e8a4cda8b9.png",
+    "question": "What is the fewest steps for a loaded cart from S to dock B? Answer with an integer, or X if unreachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "e7e4858552466c8b",
+    "image": "images/e7e4858552466c8b.png",
+    "question": "Can a person on foot reach dock B from S? Answer YES or NO.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "8c0d333f2e1d4e06",
+    "image": "images/8c0d333f2e1d4e06.png",
+    "question": "What is the fewest steps for a loaded cart from S to dock A? Answer with an integer, or X if unreachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "0a69a127114af356",
+    "image": "images/0a69a127114af356.png",
+    "question": "How many of the two docks can a loaded cart reach from S? Answer 0, 1, or 2.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "5aea0abd595ad2dd",
+    "image": "images/5aea0abd595ad2dd.png",
+    "question": "Which dock is closest to S for a loaded cart? Answer A, B, TIE, or NONE if neither is reachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "c7b85d9650b8ee1e",
+    "image": "images/c7b85d9650b8ee1e.png",
+    "question": "Can a loaded cart reach dock A from S? Answer YES or NO.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "da383a2d36076fbf",
+    "image": "images/da383a2d36076fbf.png",
+    "question": "How many of the two docks can a loaded cart reach from S? Answer 0, 1, or 2.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "8b98a961193fffcf",
+    "image": "images/8b98a961193fffcf.png",
+    "question": "What is the fewest steps for a person on foot from S to dock A? Answer with an integer, or X if unreachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "9ebf595bf4845de8",
+    "image": "images/9ebf595bf4845de8.png",
+    "question": "Can a person on foot reach dock B from S? Answer YES or NO.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "7c50e86381c26db9",
+    "image": "images/7c50e86381c26db9.png",
+    "question": "How many of the two docks can a person on foot reach from S? Answer 0, 1, or 2.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "1269e0f24599c400",
+    "image": "images/1269e0f24599c400.png",
+    "question": "How many of the two docks can a loaded cart reach from S? Answer 0, 1, or 2.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "6d8baca1936b5e2a",
+    "image": "images/6d8baca1936b5e2a.png",
+    "question": "Which dock is closest to S for a loaded cart? Answer A, B, TIE, or NONE if neither is reachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "2c3340313e06c143",
+    "image": "images/2c3340313e06c143.png",
+    "question": "Can a person on foot reach dock A from S? Answer YES or NO.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "da51838466fdb385",
+    "image": "images/da51838466fdb385.png",
+    "question": "Can a person on foot reach dock B from S? Answer YES or NO.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "abe67bf400af5b5b",
+    "image": "images/abe67bf400af5b5b.png",
+    "question": "What is the fewest steps for a loaded cart from S to dock B? Answer with an integer, or X if unreachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "912a6d916e94151d",
+    "image": "images/912a6d916e94151d.png",
+    "question": "How many of the two docks can a person on foot reach from S? Answer 0, 1, or 2.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "965741f330637f64",
+    "image": "images/965741f330637f64.png",
+    "question": "How many of the two docks can a loaded cart reach from S? Answer 0, 1, or 2.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "2c6f93485fddb8a5",
+    "image": "images/2c6f93485fddb8a5.png",
+    "question": "Which dock is closest to S for a person on foot? Answer A, B, TIE, or NONE if neither is reachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "9127e99f8de1ae0d",
+    "image": "images/9127e99f8de1ae0d.png",
+    "question": "Can a loaded cart reach dock A from S? Answer YES or NO.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "b01680c0d1af9d8b",
+    "image": "images/b01680c0d1af9d8b.png",
+    "question": "What is the fewest steps for a person on foot from S to dock A? Answer with an integer, or X if unreachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "09fd46fecea97c96",
+    "image": "images/09fd46fecea97c96.png",
+    "question": "What is the fewest steps for a person on foot from S to dock A? Answer with an integer, or X if unreachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "80d1c95305e57ca9",
+    "image": "images/80d1c95305e57ca9.png",
+    "question": "What is the fewest steps for a loaded cart from S to dock B? Answer with an integer, or X if unreachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "9ca0c459857a3f53",
+    "image": "images/9ca0c459857a3f53.png",
+    "question": "Which dock is closest to S for a person on foot? Answer A, B, TIE, or NONE if neither is reachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "fbc645bcc78d741d",
+    "image": "images/fbc645bcc78d741d.png",
+    "question": "How many of the two docks can a loaded cart reach from S? Answer 0, 1, or 2.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "be83a378facfb0ad",
+    "image": "images/be83a378facfb0ad.png",
+    "question": "How many of the two docks can a person on foot reach from S? Answer 0, 1, or 2.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "a84895f65594d355",
+    "image": "images/a84895f65594d355.png",
+    "question": "How many of the two docks can a person on foot reach from S? Answer 0, 1, or 2.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "00908dfe8734af7f",
+    "image": "images/00908dfe8734af7f.png",
+    "question": "Which dock is closest to S for a person on foot? Answer A, B, TIE, or NONE if neither is reachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "38834d2e877ad462",
+    "image": "images/38834d2e877ad462.png",
+    "question": "Which dock is closest to S for a loaded cart? Answer A, B, TIE, or NONE if neither is reachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "1f8c8286a191c8ff",
+    "image": "images/1f8c8286a191c8ff.png",
+    "question": "What is the fewest steps for a loaded cart from S to dock B? Answer with an integer, or X if unreachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "9554473a03715c35",
+    "image": "images/9554473a03715c35.png",
+    "question": "Which dock is closest to S for a loaded cart? Answer A, B, TIE, or NONE if neither is reachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "53907227d8a25d23",
+    "image": "images/53907227d8a25d23.png",
+    "question": "Can a person on foot reach dock B from S? Answer YES or NO.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "ea6f91b6a3ac1c9f",
+    "image": "images/ea6f91b6a3ac1c9f.png",
+    "question": "Which dock is closest to S for a person on foot? Answer A, B, TIE, or NONE if neither is reachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "83eed3a1f22ec56f",
+    "image": "images/83eed3a1f22ec56f.png",
+    "question": "Can a loaded cart reach dock A from S? Answer YES or NO.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "bb2efb13b5936917",
+    "image": "images/bb2efb13b5936917.png",
+    "question": "Can a person on foot reach dock B from S? Answer YES or NO.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "9f331bcf37182112",
+    "image": "images/9f331bcf37182112.png",
+    "question": "What is the fewest steps for a loaded cart from S to dock B? Answer with an integer, or X if unreachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "b5eaa25ea70518a0",
+    "image": "images/b5eaa25ea70518a0.png",
+    "question": "What is the fewest steps for a person on foot from S to dock A? Answer with an integer, or X if unreachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "f9b897568d4e96da",
+    "image": "images/f9b897568d4e96da.png",
+    "question": "How many of the two docks can a loaded cart reach from S? Answer 0, 1, or 2.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "dfb005b75942783b",
+    "image": "images/dfb005b75942783b.png",
+    "question": "Which dock is closest to S for a person on foot? Answer A, B, TIE, or NONE if neither is reachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "a314850f4bf0ff74",
+    "image": "images/a314850f4bf0ff74.png",
+    "question": "Can a loaded cart reach dock B from S? Answer YES or NO.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "3dd4f8f4d7b3cab7",
+    "image": "images/3dd4f8f4d7b3cab7.png",
+    "question": "Can a loaded cart reach dock B from S? Answer YES or NO.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "2ec1a97f28ec7676",
+    "image": "images/2ec1a97f28ec7676.png",
+    "question": "Can a person on foot reach dock A from S? Answer YES or NO.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "bbaa5a104db1eccf",
+    "image": "images/bbaa5a104db1eccf.png",
+    "question": "Which dock is closest to S for a person on foot? Answer A, B, TIE, or NONE if neither is reachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "9e10d40e00c06d1d",
+    "image": "images/9e10d40e00c06d1d.png",
+    "question": "Can a person on foot reach dock B from S? Answer YES or NO.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "02edbef202b9271a",
+    "image": "images/02edbef202b9271a.png",
+    "question": "Can a person on foot reach dock B from S? Answer YES or NO.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "9ad0c195ea8b8e3f",
+    "image": "images/9ad0c195ea8b8e3f.png",
+    "question": "Which dock is closest to S for a person on foot? Answer A, B, TIE, or NONE if neither is reachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "3f2f7afe5a19eba3",
+    "image": "images/3f2f7afe5a19eba3.png",
+    "question": "Which dock is closest to S for a person on foot? Answer A, B, TIE, or NONE if neither is reachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "29750278d8877c2c",
+    "image": "images/29750278d8877c2c.png",
+    "question": "Can a person on foot reach dock B from S? Answer YES or NO.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "c841e17068a6b6ad",
+    "image": "images/c841e17068a6b6ad.png",
+    "question": "What is the fewest steps for a person on foot from S to dock A? Answer with an integer, or X if unreachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "45d109fb251ab92d",
+    "image": "images/45d109fb251ab92d.png",
+    "question": "What is the fewest steps for a loaded cart from S to dock B? Answer with an integer, or X if unreachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "a7ea6df538641a39",
+    "image": "images/a7ea6df538641a39.png",
+    "question": "How many of the two docks can a loaded cart reach from S? Answer 0, 1, or 2.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "ad25a2ae36dc0710",
+    "image": "images/ad25a2ae36dc0710.png",
+    "question": "Which dock is closest to S for a loaded cart? Answer A, B, TIE, or NONE if neither is reachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "afbb6e017e54a343",
+    "image": "images/afbb6e017e54a343.png",
+    "question": "How many of the two docks can a loaded cart reach from S? Answer 0, 1, or 2.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "434350ce9f293554",
+    "image": "images/434350ce9f293554.png",
+    "question": "How many of the two docks can a person on foot reach from S? Answer 0, 1, or 2.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "5ca0d5e7568dc10b",
+    "image": "images/5ca0d5e7568dc10b.png",
+    "question": "How many of the two docks can a loaded cart reach from S? Answer 0, 1, or 2.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "48db9e283f041480",
+    "image": "images/48db9e283f041480.png",
+    "question": "Can a person on foot reach dock B from S? Answer YES or NO.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "25d417633fc910d1",
+    "image": "images/25d417633fc910d1.png",
+    "question": "Which dock is closest to S for a loaded cart? Answer A, B, TIE, or NONE if neither is reachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "ce6a92f567c1f7a8",
+    "image": "images/ce6a92f567c1f7a8.png",
+    "question": "How many of the two docks can a person on foot reach from S? Answer 0, 1, or 2.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "f0a8fc06f162de4d",
+    "image": "images/f0a8fc06f162de4d.png",
+    "question": "Which dock is closest to S for a loaded cart? Answer A, B, TIE, or NONE if neither is reachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "36033c45e6f0ac84",
+    "image": "images/36033c45e6f0ac84.png",
+    "question": "How many of the two docks can a loaded cart reach from S? Answer 0, 1, or 2.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "528d9451cc90126c",
+    "image": "images/528d9451cc90126c.png",
+    "question": "What is the fewest steps for a person on foot from S to dock A? Answer with an integer, or X if unreachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "052b1a6f47af4a6d",
+    "image": "images/052b1a6f47af4a6d.png",
+    "question": "What is the fewest steps for a person on foot from S to dock A? Answer with an integer, or X if unreachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "e39fd3c1a97f3eb4",
+    "image": "images/e39fd3c1a97f3eb4.png",
+    "question": "How many of the two docks can a person on foot reach from S? Answer 0, 1, or 2.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "39facfa519406f88",
+    "image": "images/39facfa519406f88.png",
+    "question": "Can a loaded cart reach dock A from S? Answer YES or NO.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "94256d82bf40d70f",
+    "image": "images/94256d82bf40d70f.png",
+    "question": "Can a person on foot reach dock B from S? Answer YES or NO.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "db946708f855c49f",
+    "image": "images/db946708f855c49f.png",
+    "question": "Which dock is closest to S for a person on foot? Answer A, B, TIE, or NONE if neither is reachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "eff2853aaa5ced9c",
+    "image": "images/eff2853aaa5ced9c.png",
+    "question": "Which dock is closest to S for a loaded cart? Answer A, B, TIE, or NONE if neither is reachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "c56c290ca0cb4681",
+    "image": "images/c56c290ca0cb4681.png",
+    "question": "What is the fewest steps for a loaded cart from S to dock B? Answer with an integer, or X if unreachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "035bb5c54348abf2",
+    "image": "images/035bb5c54348abf2.png",
+    "question": "What is the fewest steps for a person on foot from S to dock A? Answer with an integer, or X if unreachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "5b911b8de13a9a52",
+    "image": "images/5b911b8de13a9a52.png",
+    "question": "Which dock is closest to S for a person on foot? Answer A, B, TIE, or NONE if neither is reachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "0a3007c36ff8a720",
+    "image": "images/0a3007c36ff8a720.png",
+    "question": "How many of the two docks can a loaded cart reach from S? Answer 0, 1, or 2.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "547c85003628d6eb",
+    "image": "images/547c85003628d6eb.png",
+    "question": "How many of the two docks can a person on foot reach from S? Answer 0, 1, or 2.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "9189c0242c50c371",
+    "image": "images/9189c0242c50c371.png",
+    "question": "Which dock is closest to S for a person on foot? Answer A, B, TIE, or NONE if neither is reachable.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "5f81a3842cba3aa2",
+    "image": "images/5f81a3842cba3aa2.png",
+    "question": "How many of the two docks can a loaded cart reach from S? Answer 0, 1, or 2.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "b0779bdf9ebba748",
+    "image": "images/b0779bdf9ebba748.png",
+    "question": "Can a person on foot reach dock A from S? Answer YES or NO.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "8274d8b0a9ec580f",
+    "image": "images/8274d8b0a9ec580f.png",
+    "question": "How many of the two docks can a loaded cart reach from S? Answer 0, 1, or 2.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "5d6045c2e9231b18",
+    "image": "images/5d6045c2e9231b18.png",
+    "question": "How many of the two docks can a loaded cart reach from S? Answer 0, 1, or 2.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  },
+  {
+    "id": "c6a0b2357518f88c",
+    "image": "images/c6a0b2357518f88c.png",
+    "question": "Can a person on foot reach dock A from S? Answer YES or NO.",
+    "rules": "S is the start; A and B are docks. Cream squares are open aisles. Dark hatched squares are racks. Gold squares with two bars are narrow aisles. Move one square per step, horizontally or vertically. Racks block everyone. People may use narrow aisles. Carts may only use open aisles. Start and dock squares are open; you may pass through a dock."
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "all_three_correct": {
+    "correct": 0,
+    "total": 0
+  },
+  "answered": 16,
+  "base_and_changed_correct": {
+    "correct": 0,
+    "total": 0
+  },
+  "base_and_control_correct": {
+    "correct": 0,
+    "total": 0
+  },
+  "by_family": {
+    "coverage": {
+      "correct": 3,
+      "total": 4
+    },
+    "distance": {
+      "correct": 4,
+      "total": 4
+    },
+    "nearest": {
+      "correct": 4,
+      "total": 4
+    },
+    "reachability": {
+      "correct": 4,
+      "total": 4
+    }
+  },
+  "by_mode": {
+    "cart": {
+      "correct": 8,
+      "total": 8
+    },
+    "foot": {
+      "correct": 7,
+      "total": 8
+    }
+  },
+  "missing_or_empty": 0,
+  "overall": {
+    "correct": 15,
+    "total": 16
+  }
+}

@@ -1,0 +1,20 @@
+test_api_payload_and_response (test_factory.FloorPlans.test_api_payload_and_response) ... ok
+test_audit_rejects_tampered_reference_and_incomplete_group (test_factory.FloorPlans.test_audit_rejects_tampered_reference_and_incomplete_group) ... ok
+test_count_steps_and_pass_through_dock (test_factory.FloorPlans.test_count_steps_and_pass_through_dock) ... ok
+test_diagonal_touch_is_disconnected (test_factory.FloorPlans.test_diagonal_touch_is_disconnected) ... ok
+test_invalid_swatch (test_factory.FloorPlans.test_invalid_swatch) ... ok
+test_missing_marker (test_factory.FloorPlans.test_missing_marker) ... ok
+test_nearest_tie (test_factory.FloorPlans.test_nearest_tie) ... ok
+test_no_oracle_fields_in_model_input (test_factory.FloorPlans.test_no_oracle_fields_in_model_input) ... ok
+test_no_overwrite (test_factory.FloorPlans.test_no_overwrite) ... ok
+test_one_narrow_passage (test_factory.FloorPlans.test_one_narrow_passage) ... ok
+test_provider_limit_and_resume (test_factory.FloorPlans.test_provider_limit_and_resume) ... ok
+test_replay_and_distinct_seeds (test_factory.FloorPlans.test_replay_and_distinct_seeds) ... ok
+test_scoring_and_missing (test_factory.FloorPlans.test_scoring_and_missing) ... ok
+test_shortcut_cannot_pass_matched_triplets (test_factory.FloorPlans.test_shortcut_cannot_pass_matched_triplets) ... ok
+test_unreachable_and_one_reachable (test_factory.FloorPlans.test_unreachable_and_one_reachable) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.790s
+
+OK

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#122e36">
+<title>AisleProof · Visual Task Factory</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#172f37;background:#f4f6f4;font:16px/1.5 "Inter",system-ui,sans-serif}header{background:#142f38;color:white;border-bottom:4px solid #c2ed77}header>div,main,footer{max-width:1140px;margin:auto;padding:16px 26px}header>div{display:flex;align-items:center;justify-content:space-between;gap:14px}header b{font-size:22px;letter-spacing:-1px}.brand{display:inline-grid;grid-template-columns:repeat(3,5px);gap:2px;vertical-align:middle;margin-right:8px}.brand i{height:5px;background:#bdea78}.brand i:nth-child(2),.brand i:nth-child(7){visibility:hidden}header span:last-child{font-size:14px;color:#d8e3e4}main{padding-top:34px}h1{font-size:clamp(2.2rem,5vw,3.7rem);line-height:1.02;letter-spacing:-.065em;margin:0 0 12px}h2{font-size:1.3rem;letter-spacing:-.04em;margin:0 0 8px}p{margin:6px 0 16px}.intro{color:#42585d;max-width:710px}.bar,.variants,.legend,.form,.actions{display:flex;flex-wrap:wrap;align-items:center;gap:9px}.bar{margin:23px 0 14px;justify-content:space-between}.bar label{font-size:14px;font-weight:650}.bar select{margin-left:6px}button,select,input{font:inherit;border:1px solid #aebcb9;border-radius:7px;padding:9px 13px;background:white;color:#18373e}button,select{cursor:pointer}button:hover,select:hover{border-color:#147469}button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #168375;outline-offset:3px}button.active,.primary{background:#0d625a;color:white;border-color:#0d625a}.workspace{display:grid;grid-template-columns:minmax(300px,1.1fr) minmax(290px,1fr);gap:18px}.panel{border:1px solid #c8d3cf;border-radius:14px;background:white;padding:21px;min-width:0}.floor{background:#e9efec;display:grid;place-items:center;min-height:300px;border-radius:8px;padding:18px;margin:14px 0}.mapbox{position:relative;max-width:100%;width:min(100%,390px);aspect-ratio:1}.mapbox img,.mapbox canvas{display:block;position:absolute;width:100%;height:100%;inset:0}.legend{font-size:14px;color:#3e565b;column-gap:15px}.legend span{display:flex;align-items:center;gap:6px}.sw{width:17px;height:17px;border-radius:3px;display:inline-block;border:1px solid #88969a}.open{background:#f4f0e7}.rack{background:repeating-linear-gradient(120deg,#344551 0 5px,#546673 6px 7px)}.narrow{background:repeating-linear-gradient(90deg,#f2cd85 0 5px,#855f30 6px 7px)}.variants{margin-bottom:22px}.variants button{font-size:14px;padding:8px 10px}.meta{font:600 13px/1.4 ui-monospace,monospace;letter-spacing:.05em;text-transform:uppercase;color:#50716e}.question{font-size:clamp(1.28rem,2.8vw,1.85rem);line-height:1.18;margin:8px 0 14px;letter-spacing:-.04em}.rules,footer{color:#465e63}.rules{font-size:15px}.form{margin:18px 0 10px}.form input{width:145px}.feedback{padding:11px 14px;border-radius:6px;background:#ecf4ed;border-left:4px solid #357756;margin:12px 0}.feedback.bad{background:#fdf2e6;border-color:#ab6531}.feedback[hidden],.actions[hidden]{display:none}.actions{margin:8px 0}.actions button{font-size:14px}.footnote{margin:13px 0 0;font-size:14px;color:#496467}details{margin-top:17px;border-top:1px solid #d5dfdb;padding:13px 0 0}summary{cursor:pointer;font-weight:650}footer{padding-bottom:30px;font-size:14px}
+@media(max-width:740px){main,header>div,footer{padding-left:15px;padding-right:15px}.workspace{grid-template-columns:1fr;gap:12px}.bar{align-items:flex-start}.bar label{display:grid;gap:4px}.bar select{margin:0}.floor{min-height:190px;padding:11px}.panel{padding:16px}.variants{margin-bottom:12px}.mapbox{width:min(100%,320px)}}
+</style>
+<header><div><b><span class="brand" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>AisleProof</b><span>Visual Task Factory</span></div></header>
+<main><h1>Warehouse routing lab</h1><p class="intro">Trace a route from S to the loading docks. Then change one aisle square and see whether your answer still holds.</p>
+<div class="bar"><label>Warehouse plan <select id="plan"></select></label><button id="generate">Generate a new plan</button></div>
+<div class="workspace"><section class="panel" aria-label="Floor plan"><h2>Floor plan</h2><div class="floor"><div class="mapbox"><img id="map" alt="Warehouse grid with start S, docks A and B, open aisles, racks and narrow aisles."><canvas id="ink" aria-hidden="true"></canvas></div></div><div class="legend"><span><i class="sw open"></i>Open aisle</span><span><i class="sw rack"></i>Rack</span><span><i class="sw narrow"></i>Narrow aisle</span></div><p class="footnote" id="mapnote"></p></section>
+<section class="panel"><div class="variants" role="group" aria-label="Plan variant"><button data-role="base">Original</button><button data-role="changed">Route change</button><button data-role="control">Control edit</button></div>
+<div class="meta" id="mode"></div><h2 class="question" id="question"></h2><p class="rules" id="rules"></p><form class="form" id="entry"><input id="answer" aria-label="Your answer" autocomplete="off" placeholder="Your answer" required><button class="primary">Check answer</button></form><button id="reveal">Show verified answer</button>
+<div class="feedback" id="feedback" role="status" hidden></div><div class="actions" id="routes" hidden><button data-dock="A">Trace dock A</button><button data-dock="B">Trace dock B</button></div><p class="footnote" id="trace" aria-live="polite"></p>
+<details><summary>How the check works</summary><p>Each reference answer is computed twice. For the packaged plans, a graph search reads the layout and a second program decodes the PNG pixels and repeatedly updates distances until they stop changing. A route change must alter the answer. A control edit changes one other square while preserving the answer.</p><p>New browser plans use the same movement rules. A separate distance check re-reads the colors of the freshly drawn image before the plan is accepted.</p></details>
+</section></div></main><footer id="footer"></footer>
+<script>
+'use strict';
+const cases=__RELEASE_DATA__;
+const sampleCount=cases.length, colors={'.':'#f4f0e7','#':'#344551','~':'#f2cd85',S:'#096e64',A:'#2855a0',B:'#71457c'};
+const $=id=>document.getElementById(id), select=$('plan');
+const labels={reachability:'Reachability',distance:'Shortest route',nearest:'Nearest dock',coverage:'Dock coverage'};
+let selected=0,role='base',route=null;
+const state=()=>cases[selected], variant=()=>state().plans[role];
+function option(i){const o=document.createElement('option');o.value=i;o.textContent=(i<sampleCount?'Plan '+(i+1):'Generated '+(i-sampleCount+1))+' · '+labels[cases[i].family];select.append(o)}
+cases.forEach((_,i)=>option(i));
+function neighbors(r,c,n){return [[r-1,c],[r,c+1],[r+1,c],[r,c-1]].filter(([y,x])=>y>=0&&x>=0&&y<n&&x<n)}
+function walk(board,mode){
+ const n=board.length,targets={},parent=new Map(),dist=new Map();
+ board.forEach((row,r)=>[...row].forEach((v,c)=>{if('SAB'.includes(v))targets[v]=r*n+c}));
+ let q=[targets.S];dist.set(q[0],0);
+ for(let j=0;j<q.length;j++){let p=q[j];for(const [r,c] of neighbors(Math.floor(p/n),p%n,n)){
+  let k=r*n+c,v=board[r][c];if(dist.has(k)||v==='#'||(mode==='cart'&&v==='~'))continue;
+  dist.set(k,dist.get(p)+1);parent.set(k,p);q.push(k);
+ }}
+ return {dist,targets,parent,n};
+}
+function drawOverlay(){
+ const board=variant().board,n=board.length,w=n*44+24,canvas=$('ink');
+ canvas.width=w;canvas.height=w;const ctx=canvas.getContext('2d'),edit=variant().edit;
+ if(edit){ctx.strokeStyle='#de6923';ctx.lineWidth=5;ctx.strokeRect(14+edit[1]*44,14+edit[0]*44,38,38)}
+ if(!route)return;
+ const g=walk(board,state().mode),p=g.targets[route],steps=g.dist.get(p);
+ if(steps===undefined){$('trace').textContent='Dock '+route+' is unreachable under this movement rule.';return}
+ const cells=[];for(let k=p;k!==undefined;k=g.parent.get(k))cells.unshift(k);
+ for(const [color,width] of [['#172f37',7],['#bef36d',4]]){ctx.strokeStyle=color;ctx.lineWidth=width;ctx.lineJoin='round';ctx.beginPath();
+ cells.forEach((k,i)=>{const x=34+(k%n)*44,y=34+Math.floor(k/n)*44;i?ctx.lineTo(x,y):ctx.moveTo(x,y)});ctx.stroke()}
+ $('trace').textContent='Shortest route to dock '+route+' takes '+steps+' steps.';
+}
+function reset(){
+ const g=state(),v=variant();route=null;select.value=selected;
+ document.querySelectorAll('[data-role]').forEach(el=>{el.classList.toggle('active',el.dataset.role===role);el.setAttribute('aria-pressed',el.dataset.role===role)});
+ $('map').src=v.img;$('mode').textContent=labels[g.family]+' / '+(g.mode==='cart'?'Loaded cart':'On foot');
+ $('question').textContent=g.question;$('rules').textContent='One step moves one square horizontally or vertically. Racks block everyone. '+(g.mode==='cart'?'A cart cannot enter a narrow aisle.':'A person may walk through a narrow aisle.')+' Dock squares are open.';
+ $('answer').value='';$('feedback').hidden=true;$('routes').hidden=true;$('trace').textContent='';
+ $('mapnote').textContent=v.edit?'The orange outline marks the one square edited from the original.':'S marks the start. A and B mark the loading docks.';
+ $('footer').textContent=sampleCount+' verified plan groups · '+(sampleCount*3)+' packaged tasks · Innodata AI Hackathon';drawOverlay()
+}
+function check(reveal){const typed=$('answer').value.trim().toUpperCase(),ans=variant().answer,ok=typed===ans;
+ const el=$('feedback');el.hidden=false;el.classList.toggle('bad',!reveal&&!ok);
+ el.textContent=reveal?'Verified answer: '+ans:ok?'Correct. Verified answer: '+ans:'That answer differs. Verified answer: '+ans;
+ $('routes').hidden=false}
+$('entry').onsubmit=e=>{e.preventDefault();check(false)};$('reveal').onclick=()=>check(true);
+select.onchange=()=>{selected=Number(select.value);role='base';reset()};
+document.querySelectorAll('[data-role]').forEach(b=>b.onclick=()=>{role=b.dataset.role;reset()});
+document.querySelectorAll('[data-dock]').forEach(b=>b.onclick=()=>{route=b.dataset.dock;drawOverlay()});
+function paint(board){
+ const n=board.length,canvas=document.createElement('canvas');canvas.width=canvas.height=24+n*44;const ctx=canvas.getContext('2d');
+ ctx.fillStyle='#152c34';ctx.fillRect(0,0,canvas.width,canvas.height);
+ board.forEach((row,r)=>[...row].forEach((v,c)=>{let x=12+c*44,y=12+r*44;ctx.fillStyle=colors[v];ctx.fillRect(x,y,43,43);
+ if(v==='#'||v==='~'){ctx.strokeStyle=v==='#'?'#546673':'#855f30';ctx.lineWidth=2;
+ for(const o of v==='#'?[10,19,28]:[12,29]){ctx.beginPath();ctx.moveTo(x+o,y+32);ctx.lineTo(x+o+(v==='#'?12:0),y+10);ctx.stroke()}}
+ if('SAB'.includes(v)){ctx.fillStyle='white';ctx.font='bold 24px system-ui';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(v,x+21,y+21)}}));
+ return canvas
+}
+function pixelReach(canvas){
+ const rgb=canvas.getContext('2d').getImageData(0,0,canvas.width,canvas.height),n=(rgb.width-24)/44,tiles=[],seen=new Set();
+ for(let r=0;r<n;r++)for(let c=0;c<n;c++){const p=((16+r*44)*rgb.width+16+c*44)*4;
+ const hex='#'+[...rgb.data.slice(p,p+3)].map(v=>v.toString(16).padStart(2,'0')).join('');
+ const tile=Object.keys(colors).find(k=>colors[k]===hex);if(!tile)throw Error('Unrecognized cell');tiles.push(tile);if(tile==='S')seen.add(tiles.length-1)}
+ let last=-1;while(last!==seen.size){last=seen.size;for(let i=0;i<tiles.length;i++){
+ if(tiles[i]==='#'||tiles[i]==='~')continue;
+ if((i>=n&&seen.has(i-n))||(i+n<tiles.length&&seen.has(i+n))||(i%n>0&&seen.has(i-1))||(i%n<n-1&&seen.has(i+1)))seen.add(i)}}
+ return seen.has(tiles.indexOf('A'))?'YES':'NO'
+}
+function newCase(){
+ for(let attempt=0;attempt<80;attempt++){
+ const n=7,board=Array.from({length:n},()=>Array.from({length:n},()=>{const x=Math.random();return x<.28?'#':x<.38?'~':'.'}));
+ const indices=Array.from({length:n*n},(_,i)=>i);
+ for(let i=indices.length-1;i>0;i--){let k=Math.floor(Math.random()*(i+1));[indices[k],indices[i]]=[indices[i],indices[k]]}
+ 'SAB'.split('').forEach((k,i)=>board[Math.floor(indices[i]/n)][indices[i]%n]=k);
+ const rows=board.map(row=>row.join(''));
+ const solution=b=>{const g=walk(b,'cart');return g.dist.has(g.targets.A)?'YES':'NO'};
+ const base=solution(rows),plans={base:{board:rows,answer:base,edit:null}};
+ for(const i of indices.slice(3)){const r=Math.floor(i/n),c=i%n,edit=[...rows];edit[r]=rows[r].slice(0,c)+(rows[r][c]==='.'?'#':'.')+rows[r].slice(c+1);
+ const ans=solution(edit),key=ans===base?'control':'changed';if(!plans[key])plans[key]={board:edit,answer:ans,edit:[r,c]};if(plans.control&&plans.changed)break}
+ if(!plans.control||!plans.changed)continue;
+ for(const v of Object.values(plans)){const canvas=paint(v.board);if(pixelReach(canvas)!==v.answer)throw Error('Image verification failed');v.img=canvas.toDataURL('image/png')}
+ return {family:'reachability',mode:'cart',question:'Can a loaded cart reach dock A from S? Answer YES or NO.',plans}}
+ throw Error('No valid triplet was found. Try generating again.')
+}
+$('generate').onclick=()=>{try{cases.push(newCase());selected=cases.length-1;option(selected);role='base';reset()}catch(e){$('trace').textContent=e.message}};
+reset();
+</script></html>
